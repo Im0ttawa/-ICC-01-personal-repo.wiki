@@ -1,0 +1,9 @@
+# Alex (aka 0ttawa) cybersecurity wiki
+
+This wiki will be my documentation hub for my journey
+_______   __    __                                    
+\   _  \_/  |__/  |______ __  _  _______              
+/  /_\  \   __\   __\__  \\ \/ \/ /\__  \             
+\  \_/   \  |  |  |  / __ \\     /  / __ \_           
+ \_____  /__|  |__| (____  /\/\_/  (____  /___________
+       \/                \/             \____________
